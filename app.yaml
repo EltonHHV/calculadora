@@ -1,0 +1,10 @@
+runtime: php83
+entrypoint: serve api/index.php
+
+handlers:
+- url: /(.+\.(gif|png|jpg|jpeg|svg|ico|webp|css|js))$
+  static_files: \1
+  upload: .+\.(gif|png|jpg|jpeg|svg|ico|webp|css|js)$
+
+- url: /.*
+  script: auto
